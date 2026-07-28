@@ -8,7 +8,7 @@ Email Me 👉 ✉️ **jainamshah898@gmail.com** For Collaboration/Project or An
 - 👯 **I’m looking to collaborate on:** AI, Full Stack Development, Open Source, and Machine Learning Projects
 - 🤔 **I’m looking for help with:** Advanced AI Integration, System Design, and Scalable Web Applications
 - 💬 **Ask me about:** Python, Java, Django, React.js, Web Development, AI, Machine Learning, and Data Science
-- 📫 **How to reach me:** your-email@example.com
+- 📫 **How to reach me:** jainamshah898@gmail.com
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I love turning innovative ideas into real-world AI-powered applications and enjoy learning new technologies every day.
 
