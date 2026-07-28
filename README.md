@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Jainam Shah
-**A passionate FullStack Developer || Data Scientist **
+**Full Stack Developer | AI Engineer | BCA Student **
 
 Email Me 👉 ✉️ **jainamshah898@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
