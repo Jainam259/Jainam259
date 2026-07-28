@@ -36,15 +36,26 @@ An AI-powered web application that generates intelligent captions for uploaded i
 
 ---
 
+**🤖 AI Legal Precedent Case Analyzer**
+An AI-powered legal document analysis platform that helps users upload case files, extract key information, summarize judgments, and search similar legal precedents using Natural Language Processing (NLP) and Large Language Models (LLMs).
+
+➡️ **[View Project]()**
+
+---
+
 **🏨 Hostel Management System**
 A full-stack web application developed using Django for managing hostel registrations, room allocation, bookings, user authentication, and student profiles with an intuitive interface.
 
 ➡️ **[View Project](https://github.com/Jainam259/HostelManagement)**
 
+---
+
 **🎉 Event Management System**
 A full-stack event management platform built with React, Node.js, Express, and MongoDB that enables users to create, manage, and participate in events with secure authentication.
 
 ➡️ **[View Project](https://github.com/Jainam259/Event-Management-System)**
+
+---
 
 **🎧 AudioGuide**
 A smart audio guide platform developed using Django that enables users to explore locations through interactive audio descriptions. The application supports multilingual audio, responsive design, and an intuitive interface to deliver an engaging and accessible user experience.
@@ -52,26 +63,26 @@ A smart audio guide platform developed using Django that enables users to explor
 
 ➡️ **[View Project](https://github.com/Jainam259/AudioGuide)**
 
+---
+
 <h3>💼 Experience</h3>
 
-**Production Opertions Intern** @ Blue Star Limited (May-Jun2026)
-- Assisted in production and manufacturing operations.
-- Gained exposure to HVAC systems, industrial processes, and plant operations.
+### 💻 Software Development Intern | Way to Web (Jan 2025 – Mar 2025)
 
-**Mechanical Engineering Intern** | DK Engineering Works (Jun2025)
-- Observed CNC machining, fabrication, and manufacturing processes.
-- Learned quality inspection and production workflow.
+- Contributed to the development and maintenance of web applications using modern technologies.
+- Collaborated with the development team to implement new features and resolve bugs.
+- Designed responsive user interfaces and integrated backend APIs.
+- Participated in code reviews, testing, and software deployment.
+- Gained hands-on experience with Git, Agile development, and real-world software engineering practices.
 
 ---
 
 <h3>🏆 Certifications</h3>
 
-- NISM Investor Awareness Certification
-- Microsoft Excel
-- HP LIFE – Inventory Management
-- HP LIFE – Sales Forecasting
-- TCS iON – Strategic & Category Management
-- LearnVern – Microsoft Excel
+- 🏅 [30 Days of Power BI](https://github.com/Jainam259/Certificate/blob/main/30_Days_PowerBi.png)
+- 🏅 [PostgreSQL Certificate](https://github.com/Jainam259/Certificate/blob/main/Postgresql-Certificate.pdf)
+- 🏅 [Python Programming (CodeWithHarry)](https://github.com/Jainam259/Certificate/blob/main/Python_CodeWithharry.pdf)
+- 🏅 [The Ultimate Job Ready Data Science Course](https://github.com/Jainam259/Certificate/blob/main/The_Ultimate_Job_Ready_Data_Science_Course_...)
 
 ---
 
