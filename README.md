@@ -1,4 +1,7 @@
-# 💫 Hi 👋, I'm Jainam Shah
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&duration=2000&pause=200&color=00BFFF&center=true&vCenter=true&repeat=true&width=500&lines=Hi+there!+%F0%9F%91%8B;I'm+Jainam+Shah" alt="Typing SVG" />
+</h1>
+
 **Full Stack Developer | AI Engineer | BCA Student **
 
 Email Me 👉 ✉️ **jainamshah898@gmail.com** For Collaboration/Project or Anything Else. 😊😊
