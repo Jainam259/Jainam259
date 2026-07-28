@@ -36,10 +36,21 @@ An AI-powered web application that generates intelligent captions for uploaded i
 
 ---
 
-**Centrifugal Clutch Assembly (CREO)**
-Designed and assembled a Centrifugal Clutch in PTC Creo with accurate part modeling, assembly relationships, and detailed drawings.
+**🏨 Hostel Management System**
+A full-stack web application developed using Django for managing hostel registrations, room allocation, bookings, user authentication, and student profiles with an intuitive interface.
 
-➡️ **[View Project](https://github.com/Tarakshah72/Centrifugal-Clutch-Assembly)**
+➡️ **[View Project](https://github.com/Jainam259/HostelManagement)**
+
+**🎉 Event Management System**
+A full-stack event management platform built with React, Node.js, Express, and MongoDB that enables users to create, manage, and participate in events with secure authentication.
+
+➡️ **[View Project](https://github.com/Jainam259/Event-Management-System)**
+
+**🎧 AudioGuide**
+A smart audio guide platform developed using Django that enables users to explore locations through interactive audio descriptions. The application supports multilingual audio, responsive design, and an intuitive interface to deliver an engaging and accessible user experience.
+
+
+➡️ **[View Project](https://github.com/Jainam259/AudioGuide)**
 
 <h3>💼 Experience</h3>
 
