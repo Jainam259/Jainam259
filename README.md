@@ -91,7 +91,7 @@ A smart audio guide platform developed using Django that enables users to explor
 <p align="center">
 
 <br><br>
-<img src="https://streak-stats.demolab.com?user=Tarakshah72&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=Jainam259&theme=tokyonight"/>
 <br><br>
 
 </p>
